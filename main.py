@@ -184,6 +184,9 @@ def main() -> None:
     plots_dir = args.plots_dir if args.plots_dir.is_absolute() else root / args.plots_dir
     generate_plots(stats, entropy, freq, str(plots_dir))
     print(f"  Plots saved to: {plots_dir}/")
+    print("    bits_per_block_vs_N.png")
+    print("    bits_per_symbol_vs_N.png")
+    print("    frequency_histogram.png")
 
     section("Done")
 
