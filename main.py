@@ -188,7 +188,7 @@ def main() -> None:
     print("    bits_per_symbol_vs_N.png")
     print("    frequency_histogram.png")
 
-    section("Done")
+
 
 
 if __name__ == "__main__":
